@@ -2,6 +2,13 @@
 
 RaiderFlare was called **ARC Raiders Edge** before 1.6.0. Its Store id stays `arc-raiders`.
 
+## RaiderFlare 1.13.3 and FlareSync 1.8.2 (2026-12-24)
+
+New logos, in the same style as the other Edges:
+
+- RaiderFlare: the flare, its trail and the light it casts on the ground, on copper. Its mark in the dock follows.
+- FlareSync: a raider's backpack, with the sync arrows around a check.
+
 ## RaiderFlare 1.13.2 and FlareSync 1.8.1 (2026-12-08)
 
 - RaiderFlare: in the Edge Island's dots and recent pop-ups, a reminder's condition icon is no longer cut: the new
