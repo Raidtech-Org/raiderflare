@@ -164,7 +164,7 @@ Station's states and the raid totals its overlay shows. Without it, FlareSync wo
 2. On the Xeneon, open the **Store**, pick **RaiderFlare**, tap **Install**.
 3. Start ARC Raiders: the raid page fills in by itself. Map conditions work even when the game is closed.
 4. Optional: on RaiderFlare's Store sheet, under **Add-ons**, install **FlareSync** (needs Raidtech Edge Hub 0.14.0
-   and RaiderFlare 1.7.0 or newer).
+   and RaiderFlare 1.12.0 or newer).
 
 Updates come through the Store.
 
