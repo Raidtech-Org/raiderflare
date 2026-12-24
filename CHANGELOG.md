@@ -2,6 +2,10 @@
 
 RaiderFlare was called **ARC Raiders Edge** before 1.6.0. Its Store id stays `arc-raiders`.
 
+## RaiderFlare 1.13.4 (2026-12-24)
+
+- Updated or uninstalled while it was downloading the map conditions, RaiderFlare no longer goes on downloading them in the background until the hub restarts.
+
 ## RaiderFlare 1.13.3 and FlareSync 1.8.2 (2026-12-24)
 
 New logos, in the same style as the other Edges:
